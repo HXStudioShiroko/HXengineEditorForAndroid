@@ -1,0 +1,10 @@
+build/
+.gradle/
+.cxx/
+.idea/
+local.properties
+*.log
+*.tar.gz
+launcher/src/main/assets/editor.apk
+Dist/
+

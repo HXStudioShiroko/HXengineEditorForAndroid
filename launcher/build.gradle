@@ -1,0 +1,35 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.hxengine.launcher'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.hxengine.launcher'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0.0'
+    }
+    buildTypes {
+        debug { debuggable true }
+        release { minifyEnabled false }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    sourceSets { main { assets.srcDirs = ['src/main/assets'] } }
+}
+
+// Build the editor APK first, then bundle it as the launcher payload.
+def editorApk = rootProject.file('editor/build/outputs/apk/debug/editor-debug.apk')
+def bundleDir = file('src/main/assets')
+tasks.register('copyEditorApk', Copy) {
+    dependsOn(':editor:assembleDebug')
+    from editorApk
+    into bundleDir
+    rename { 'editor.apk' }
+}
+tasks.named('preBuild').configure { dependsOn('copyEditorApk') }

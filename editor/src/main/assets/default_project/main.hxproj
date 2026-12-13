@@ -1,0 +1,10 @@
+﻿# HXEngine project
+Version=1
+Name=Hello Cube
+Scene=Config/Scenes.hxscene
+Assets=Assets
+PackPrefix=main
+PackSizeMB=1024
+AndroidPackage=com.hxengine.sample
+AndroidAppName=Hello Cube
+AndroidIcon=
