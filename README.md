@@ -14,6 +14,12 @@ Android 触屏版 HXEngine 编辑器，包含：
 > GitHub：**https://github.com/HXStudioShiroko/HXengineEditorForAndroid**
 > Windows Editor → Android 功能对齐表：[FEATURE_PARITY.md](FEATURE_PARITY.md)
 
+## 直接下载
+
+- Release：**https://github.com/HXStudioShiroko/HXengineEditorForAndroid/releases/tag/v1.0.0**
+- 先装 `HXengineEditorForAndroid-Launcher.apk`
+- 再通过启动器安装 `HXengineEditorForAndroid-Editor.apk`
+
 ## 可用性状态
 
 **可以编辑场景并导出可安装的 arm64 APK。**
