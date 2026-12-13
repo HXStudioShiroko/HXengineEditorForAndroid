@@ -11,6 +11,7 @@ Android 触屏版 HXEngine 编辑器，包含：
 
 > 目录：`E:\AB\HXEngine\Editor\HXengineEditorForAndroid`
 > 引擎源码：`E:\AB\HXEngine\Editor\HXengineEditorForAndroid\engine`
+> GitHub：**https://github.com/HXStudioShiroko/HXengineEditorForAndroid**
 > Windows Editor → Android 功能对齐表：[FEATURE_PARITY.md](FEATURE_PARITY.md)
 
 ## 可用性状态
@@ -224,7 +225,7 @@ adb install -r launcher/build/outputs/apk/debug/launcher-debug.apk
 ## 6. 目录结构
 
 ```text
-Editor for Android/
+HXengineEditorForAndroid/
 ├─ settings.gradle
 ├─ build.gradle
 ├─ editor/
